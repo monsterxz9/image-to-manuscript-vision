@@ -80,3 +80,7 @@ Claude Code：
 ## 说明
 
 `scripts/` 中的脚本只负责文件清单、尺寸、字数和存疑标记统计，不包含任何文字识别功能。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。

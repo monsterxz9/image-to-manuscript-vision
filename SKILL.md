@@ -1,6 +1,7 @@
 ---
 name: image-to-manuscript-vision
 description: 使用模型原生视觉能力，把书页照片、扫描页、截图或成组图片逐页转写为可编辑文稿；适用于“提取图片文字、整理成文稿、图片转 TXT/Markdown/Word、逐页抄录”等任务。默认禁止调用 OCR、Tesseract、PaddleOCR、EasyOCR、ocrmypdf、云端文字识别或其他自动识别引擎；仅在用户明确同意后才可改用 OCR。不适用于用户只要摘要、翻译或图片内容解释的情况。
+license: MIT
 ---
 
 # 图片转文稿（原生视觉转写）
