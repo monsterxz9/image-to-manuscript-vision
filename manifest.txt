@@ -1,0 +1,6 @@
+SKILL.md
+README.md
+assets/transcription-ledger.md
+references/quality-checklist.md
+scripts/inventory_images.py
+scripts/check_manuscript.py
